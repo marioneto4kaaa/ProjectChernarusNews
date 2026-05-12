@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "mods/tacz-1.20.1-1.1.8-release.jar",
+      "url": "https://github.com/marioneto4kaaa/ProjectChernarusNews/releases/download/modpack-v1.0.0/tacz-1.20.1-1.1.8-release.jar"
+    },
+    {
+      "path": "mods/projectchernarus-1.0.0.jar",
+      "url": "https://github.com/marioneto4kaaa/ProjectChernarusNews/releases/download/modpack-v1.0.0/projectchernarus-1.0.0.jar"
+    }
+  ]
+}
